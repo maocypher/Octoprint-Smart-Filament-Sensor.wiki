@@ -25,4 +25,4 @@ python3 filament_motion_sensor_connection_check.py
 - Move the filament manually
 Now you should see the output **Moving** or **No motion detected**
 
-Test
+Test2
